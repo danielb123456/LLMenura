@@ -1,0 +1,18 @@
+{
+    "documents": [
+        "d"
+    ],
+    "emails": [
+        "b"
+    ],
+    "messages": [
+        "c"
+    ],
+    "questionnaire": {
+        "Do you prefer short, punchy sentences or long, complex ones?": "short",
+        "Do you strictly follow capitalization rules, or do you type in mostly lowercase?": "strict",
+        "What is your favorite punctuation mark to use (e.g., em-dash, semicolon, ellipsis)?": "i don't use them",
+        "How do you typically sign off emails or messages?": "Best regards",
+        "Do you use acronyms frequently (e.g., idk, tbh)? If yes, list a few.": "none"
+    }
+}
