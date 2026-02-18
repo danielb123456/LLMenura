@@ -12,7 +12,7 @@ quant_config = BitsAndBytesConfig(
     load_in_4bit=True,                     # reduces memory footprint by 4x
     bnb_4bit_compute_dtype=torch.bfloat16, # COMPUTATIONS are done in 16-bit floats
     bnb_4bit_quant_type="nf4",             # "normal float 4" or weight distribution
-    bnb_4bit_use_double_quant=True             # Quantizes the quantization constants <- saves a little more ram
+    bnb_4bit_use_double_quant=True         # Quantizes the quantization constants <- saves a little more ram
 )
 
 # loading tokenizer and model
